@@ -1,0 +1,6 @@
+{
+  "name": "Website Roaster",
+  "description": "Witty, constructive AI-powered UI and UX design roasting with actionable web layout feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
